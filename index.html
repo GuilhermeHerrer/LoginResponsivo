@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="estilos/style.css" />
+    <link rel="stylesheet" href="estilos/mediasqueries.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>Login Responsivos</title>
+  </head>
+  <body>
+    <main>
+      <section id="login">
+        <div id="imagem"></div>
+        <div id="formulario">
+          <h1>Login</h1>
+          <p>
+            Seja bem-vindo(a). Faça login para acessar sua conta e poder fazer
+            as configurações no seu ambiente.
+          </p>
+          <form>
+            <div class="campo">
+              <i class="fa-solid fa-user"></i>
+              <input
+                type="email"
+                name="email"
+                id="email"
+                placeholder="Insira seu email."
+                autocomplete="email"
+                required
+                maxlength="30"
+                
+              />
+              <label for="email">Email</label>
+            </div>
+            <form>
+                <div class="campo">
+                  <i class="fa-solid fa-key"></i>
+                  <input
+                    type="password"
+                    name="senha"
+                    id="senha"
+                    placeholder="Insira sua senha."
+                    autocomplete="current-password"
+                    required
+                    minlength="8"
+                    maxlength="30"
+                  />
+                  <Label for="senha">Senha</Label>
+                </div>
+                <input type="submit" value="Entrar">
+                 <a href="#" class="botao">Esqueci a Senha<i class="fa-solid fa-envelope"></i></a>
+
+          </form>
+
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

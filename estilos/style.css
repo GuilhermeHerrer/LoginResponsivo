@@ -1,0 +1,140 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+:root {
+  --color-1: #000000;
+  --color-2: #192646;
+  --color-3: #475998;
+  --color-4: #7f94f7;
+  --color-5: #c2d5ff;
+}
+
+body,
+html {
+  background-color: var(--color-2);
+  height: 100vh;
+  width: 100vw;
+}
+
+main {
+  position: relative;
+  height: 100vh;
+  width: 100vw;
+}
+
+#login {
+  position: relative;
+  top: 50%;
+  left: 50%;
+  /* transform - permite rotacionar ou mover elementos*/
+  /* translate - move um elemento na horizontal e/ou vertical*/
+
+  transform: translate(-50%, -50%);
+  overflow: hidden;
+
+  background-color: var(--color-5);
+  width: 250px;
+  height: 500px;
+  border-radius: 20px;
+  box-shadow: 10px 10px 10px black;
+  transition: width 0.3s, height 0.3s;
+}
+
+#imagem {
+  background: var(--color-2) url(../imagens/logo.jpg) no-repeat;
+  background-size: cover;
+  height: 200px;
+}
+
+#formulario {
+  display: block;
+  padding: 10px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 0.8em;
+}
+
+.campo {
+  background-color: var(--color-2);
+  display: block;
+  width: 100%;
+  height: 40px;
+  border-radius: 8px;
+  margin: 8px 0px;
+}
+
+.campo > i {
+  color: var(--color-5);
+  font-size: 1.2em;
+  width: 40px;
+  padding: 5px;
+}
+
+.campo > input {
+  background-color: var(--color-5);
+  font-size: 1em;
+  width: calc(100% - 45px);
+  height: 95%;
+  border: none;
+  border-radius: 8px;
+  padding: 4px;
+}
+
+.campo > input:focus-within {
+  background-color: var(--color-4);
+  outline: none;
+}
+
+.campo > label {
+  display: none;
+}
+
+input[type="submit"] {
+  display: block;
+  width: 100%;
+  height: 40px;
+  background-color: var(--color-2);
+  color: var(--color-5);
+  border-radius: 10px;
+  cursor: pointer;
+  border: 2px solid var(--color-1);
+}
+
+input[type="submit"]:hover {
+  background-image: linear-gradient(60deg, var(--color-2), var(--color-3));
+}
+
+a{
+  text-align: center;
+}
+
+.botao{
+  background-color: var(--color-3);
+  display: block;
+  width: 100%;
+  height: 40px;
+  border-radius: 8px;
+  border: 2px solid var(--color-1);
+  margin-top: 3px;
+  color: var(--color-2);
+  text-decoration: none;
+  text-align: center;
+}
+
+.botao:hover{
+  background-color: var(--color-4);
+}
+
+.botao > i{
+  font-size: 1.1em;
+}
